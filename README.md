@@ -1,18 +1,54 @@
-# React + Vite
+# 📅 Interactive Wall Calendar Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+An interactive and responsive calendar component inspired by a physical wall calendar. This project focuses on clean UI, intuitive interactions, and real-world usability such as date range selection and task planning.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+### 📆 Calendar UI
+- Wall calendar inspired layout with hero image  
+- Clean grid structure with clear visual hierarchy  
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+### 🔵 Date Range Selection
+- Select start and end dates with clicks  
+- Automatic range highlighting  
+- Handles reverse selection  
+- Hover preview for better UX  
 
-Note: This will impact Vite dev & build performances.
+### 📝 Notes
+- Add and manage monthly notes  
 
-## Expanding the ESLint configuration
+### ✅ Task Management
+- Add, edit, and delete tasks  
+- Supports:
+  - Single-day tasks  
+  - Range-based tasks  
+- Range tasks apply across all selected dates  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🌗 Theme
+- Light / Dark mode toggle  
+
+### 📱 Responsive Design
+- Desktop: structured layout  
+- Mobile: stacked layout  
+- Fully usable across devices  
+
+---
+
+## Tech Stack
+
+- React (Vite)  
+- Tailwind CSS  
+- LocalStorage (for persistence)  
+
+---
+
+## How to Run
+
+```bash
+git clone https://github.com/PiyanshuAgarwal7781/TufTask.git
+cd calendar
+npm install
+npm run dev
